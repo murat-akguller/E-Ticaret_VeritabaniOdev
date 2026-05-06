@@ -1,0 +1,5 @@
+Hocam merhabalar gerekli kütüphanelerin kurulması için proje terminalinde şu komutu çalıştırmanız gerekli.
+pip install -r req.txt
+
+Kütüphaneler kurulduktan sonra arayüzü başlatmak için şu komutu çalıştırmanız gerekli.
+streamlit run app.py
